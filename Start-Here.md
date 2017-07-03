@@ -1,6 +1,6 @@
 # Elementary
 
-Some simple, text-based skins for Rainmeter (a desktop customization and system monitoring program)
+Some simple, text-based skins for [Rainmeter](http://www.rainmeter.net) (a desktop customization and system monitoring program)
 
 The suite includes skins for
 
@@ -11,19 +11,19 @@ The suite includes skins for
 - Basic system monitoring
 - Web search
 
-Thank you to everyone who contributed!
+Thank you to everyone who [contributed](#contributors)!
 
 ## Skin Configuration
 
-The skins are easily configurable using context menus or simple text options inside the skin files. See the [Skin Configuration](https://github.com/flyinghyrax/Elementary/wiki/Skin-Configuration) page for instructions on how to configure each skin.
+The skins are easily configurable using context menus or simple text options inside the skin files. See the [[Skin Configuration]] page for instructions on how to configure each skin.
 
 ## Changing Appearance
 
-The [Appearance Settings](https://github.com/flyinghyrax/Elementary/wiki/Appearance-Settings) page describes how to make simple appearance changes that apply to all the skins in the suite, such as fonts and colors.
+The [[Appearance Settings]] page describes how to make simple appearance changes that apply to all the skins in the suite, such as fonts and colors.
 
 ## Language Translations
 
-The suite comes with several languages available already, and it's easy to add your own. See the [Languages](https://github.com/flyinghyrax/Elementary/wiki/Languages) page for details on how to change the language the skins use, create a personal translation for your language, and contribute a translation to the project.
+The suite comes with several languages available already, and it's easy to add your own. See the [[Languages]] page for details on how to change the language the skins use, create a personal translation for your language, and contribute a translation to the project.
 
 ## Credits
 
