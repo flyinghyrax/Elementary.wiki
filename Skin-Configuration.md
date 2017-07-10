@@ -61,7 +61,23 @@ It is fairly straightforward to edit the skin to use any search provider you'd l
 
 ## System monitors
 
-(todo)
+By default, the system skins display (from left to right or top to bottom):
+
+- Used CPU %
+- Free RAM %
+- Free disk %
+- Current upload speed
+- Current download speed
+
+You can toggle the RAM and disk measurements between used percentage and free percentage using the skin context menu under "Custom skin actions".
+
+### Setting the hard drive
+
+The variable to change the hard drive can be found in `Elementary\System\shared.inc` (it is in a shared file so that both system variants will monitor the same hard drive). Just look for the `drive` variable in the `[Variables]` section.
+
+By default, the drive is set to `#PROGRAMDRIVE#`, so the skins will show disk space from whatever hard drive Rainmeter is installed on.  To monitor another drive, just replace that with the capitalized drive letter followed by a colon, like `C:`. So for example, if I wanted to monitor drive "F", I the whole line in the file would read `drive=F:`.
+
+After changing the drive letter, just save the file and refresh the system skin.
 
 ## Clocks
 
