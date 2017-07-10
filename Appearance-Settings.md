@@ -1,4 +1,4 @@
-Elementary includes some Variables which are applied to every skin in the suite. You can use these to make simple appearance changes like the font and color.
+Elementary includes some [Variables](https://docs.rainmeter.net/manual/variables/) which are applied to every skin in the suite. You can use these to make simple appearance changes like the font and color.
 
 To change any of these settings, 
 
