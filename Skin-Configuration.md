@@ -75,14 +75,49 @@ You can toggle the RAM and disk measurements between used percentage and free pe
 
 The variable to change the hard drive can be found in `Elementary\System\shared.inc` (it is in a shared file so that both system variants will monitor the same hard drive). Just look for the `drive` variable in the `[Variables]` section.
 
-By default, the drive is set to `#PROGRAMDRIVE#`, so the skins will show disk space from whatever hard drive Rainmeter is installed on.  To monitor another drive, just replace that with the capitalized drive letter followed by a colon, like `C:`. So for example, if I wanted to monitor drive "F", I the whole line in the file would read `drive=F:`.
+By default, the drive is set to `#PROGRAMDRIVE#`, so the skins will show disk space from whatever hard drive Rainmeter is installed on.  To monitor another drive, just replace that with the capitalized drive letter followed by a colon, like `C:`. So for example, if I wanted to monitor drive "F", I the whole line in the file would read:
+
+ `drive=F:`
 
 After changing the drive letter, just save the file and refresh the system skin.
 
 ## Clocks
 
-(todo)
+The clock skins can display either 12-hour or 24-hour time. You can toggle between the two using the skin context menu. Just right click on the time skin, look under "Custom skin actions", and select either "Change to 24-hour" or "Change to 12-hour".
 
 ## Weather
 
-(todo)
+The weather skin uses Weather.com's WXData feed. It can show weather data from any location you can view on weather.com, and display either English or Metric units.
+
+### Changing the units
+
+You can change the displayed units using the skin context menu. Just right-click the weather skin, and select either "Change to English units" or "Change to Metric units" to toggle between the two.
+
+### Setting your location code
+
+To find your location code, search for your desired location on Weather.com. Once you reach the page that displays the weather information for your location, check the URL bar in your web browser. The URL should look something like the following:
+
+`https://weather.com/weather/today/l/USCA0987:1:US`
+
+(This example shows the URL for San Francisco, California, US.)
+
+The location code in the URL is the portion between the last `/` and the next `:` after the last `/`; in our example it is 
+**USCA0987**:
+
+"h<i></i>ttps://weather.com/weather/today/l/**USCA0987**:1:US"
+
+Alternatively, you may already be using a skin that uses Weather.com as a data source, such as [WXDataWeather][] or [illustroSimpleWeather][]. If so, you can just use the same location code that you are using for that skin. Additionally, both of those skins include utilities to search for your location code by name.
+
+[WXDataWeather]: <http://www.deviantart.com/art/WXDataWeather-2-1-603776448>
+[illustroSimpleWeather]: <http://eclectic-tech.deviantart.com/art/illustroSimpleWeather-540403575>
+
+Once you have your location code, 
+
+1. Right-click on the weather skin and select "Edit skin". (This will open the skin file in a plain text editor.) 
+2. Find the `location` variable under the `[Variables]` section
+3. Replace the current code after the `=` sign with your code
+4. Save the file
+5. Refresh the weather skin
+
+To check the location being used by the weather skin, hover over the word "Currently" in the skin. The tool-tip will show the weather station being used. _The observation station that collects your weather data may not be exactly the same as the name of your location_, but should be geographically close by.
+
