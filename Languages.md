@@ -26,12 +26,18 @@ You can view the translation files for the included languages in the "\Elementar
 
 ## Creating a new translation
 
-(todo)
+To make your own translation file to use with Elementary, look in `...\Elementary\@Resources\Languages\` for the file `template.txt`.  This file lists all the 'keys' for the skins with no 'values' (translations).
+To make a new translation file:
+
+ 1. Make a copy of the template file, naming the new copy appropriately for your language. (see [below](#translation-file-naming))
+ 2. Open your new copy and fill in all the values after the `=` signs with the appropriate word or phrase in your language.  Save your changes.
+ 3. In `shared.inc`, set `language` (see [above](#setting-the-language)) to whatever you named your new translation file (without the .txt extension).  Save the file and refresh any open Elementary skins. The skins should now use your new translations.
+
+Please check the translation files already included in the `...\Languages\` folder for examples.
 
 ### Translation file naming
 
 The name of your new translation file is important because of the way the "language" variable is used in the weather skin.
-
 It is used in two ways:
 
 1. It matches the name of a file in the "\Elementary\@Resources\Languages\" folder
@@ -52,6 +58,18 @@ http://wxdata.weather.com/wxdata/weather/local/JAXX0047?unit=m&dayf=3&locale=en-
 [rfc4656]: <https://www.w3.org/International/articles/language-tags/>
 [subtag-tool]: <https://r12a.github.io/app-subtags/>
 
+### Other translation notes
+
+ - The default fonts _might_ not support the special characters needed for some languages.  In such cases you will need to [[change the font|Appearance Settings]] to one that includes the correct characters.
+ - Translation files with special characters should be encoded with Unicode.  You can read more specifics [here][unicode] (see the section "Using Unicode in Rainmeter" for how to save the file in a particular text editor).
+ - If a word/phrase in your language is much longer than that word/phrase in English, then there may be some problems with text being cut-off in some of the skins.  This should be easily solved with a minor positioning tweak in that skin's .ini file, but consider using shorter synonyms if possible to make it easier to redistribute your translation.
+
+[unicode]: <http://docs.rainmeter.net/tips/unicode-in-rainmeter> "Unicode in Rainmeter"
+
 ## Contributing translations
 
-(todo)
+The preferred way for users to submit new translations is through the [GitHub repository][mygh]. This process makes it easier for me to keep track of submissions and credits. Feel free to [fork the Elementary repository][howtofork], add your translation file, and [send a pull request][howtopullreq] so I can merge your translation into the main repo. You may also email me translations - just attach your translation's .txt file and indicate how you would like to be credited.
+
+[mygh]: <https://github.com/FlyingHyrax/Elementary> "Elementary on Github"
+[howtofork]: <https://help.github.com/articles/fork-a-repo> "How to fork a repo"
+[howtopullreq]: <https://help.github.com/articles/using-pull-requests> "How to use pull requests"
