@@ -41,7 +41,7 @@ The suite comes with several languages available already, and it's easy to add y
 - The primary font is [Century Gothic][cg] by Monotype Imaging
 - The secondary font is [Futurist Fixed-Width][ffw] by WSI
 - The wallpaper which inspired these skins, and is used for the .rmskin banner image and other preview images is [Elementary by emats][ebe]
-- Weather data and feed normalization is provided by the [Weather.com][weather]
+- Weather data is provided by the [Weather.com][weather]
 
 [cg]: <https://en.wikipedia.org/wiki/Century_Gothic>
 [ffw]: <http://www.dafont.com/futurist-fixed.font>
