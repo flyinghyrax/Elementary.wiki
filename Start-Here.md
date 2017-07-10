@@ -42,8 +42,10 @@ The suite comes with several languages available already, and it's easy to add y
 - The secondary font is [Futurist Fixed-Width][ffw] by WSI
 - The wallpaper which inspired these skins, and is used for the .rmskin banner image and other preview images is [Elementary by emats][ebe]
 - Weather data is provided by the [Weather.com][weather]
+- Spotify plugin by [.raptor][spotify-thread]
 
 [cg]: <https://en.wikipedia.org/wiki/Century_Gothic>
 [ffw]: <http://www.dafont.com/futurist-fixed.font>
 [ebe]: <http://interfacelift.com/wallpaper/details/1919/elementary.html>
 [weather]: <https://weather.com/>
+[spotify-thread]: <https://forum.rainmeter.net/viewtopic.php?f=18&t=17077>
