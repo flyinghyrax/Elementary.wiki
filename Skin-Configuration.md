@@ -1,4 +1,4 @@
-# General notes
+## General notes
 
 Usually, if a skin option is a kind of toggle - switching between two options, or picking between a small set of options - you can change that setting by right-clicking on the skin and looking under "Custom skin actions". Examples include changing the clocks between 12 and 24-hour time, changing the weather skin between English and Metric Units, or selecting the media player to use with the NowPlaying plugin.
 
