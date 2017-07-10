@@ -14,11 +14,11 @@ Elementary currently includes the following translations:
 | Vietnamese | `vi` |
 | Brazilian Portuguese | `pt-BR` |
 
-You can view the translation files for the included languages in the "\Elementary\@Resources\Languages\" folder.
+You can view the translation files for the included languages in the "\Elementary\\@Resources\Languages\" folder.
 
 ## Setting the language
 
-1. Open the file "\Elementary\@Resources\shared.inc" in a plain-text editor, such as Notepad, Notepad++, or Sublime Text.
+1. Open the file "\Elementary\\@Resources\shared.inc" in a plain-text editor, such as Notepad, Notepad++, or Sublime Text.
 2. Find the "language" variable under the "[Variables]" section.
 3. Set the part after the "=" sign to the code for the language in the table above
 4. Save the file
