@@ -13,6 +13,7 @@ Elementary currently includes the following translations:
 | Russian | `ru` | 
 | Vietnamese | `vi` |
 | Brazilian Portuguese | `pt-BR` |
+| Indonesian | `id` |
 
 You can view the translation files for the included languages in the "\Elementary\\@Resources\Languages\" folder.
 
