@@ -35,6 +35,7 @@ The suite comes with several languages available already, and it's easy to add y
 - Requios: Dutch translation
 - lewwcom: Vietnamese translation
 - DietrichHeinz: Brazilian Portuguese translation
+- jogerj: Indonesian translation
 
 ### Resources
 
